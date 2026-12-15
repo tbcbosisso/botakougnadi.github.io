@@ -96,7 +96,7 @@ DS4 gave me another opportunity to practice usability testing. Being able to wat
 These experiences showed me that design improves when different people are involved. Designers bring their ideas, but users bring experiences and perspectives that designers might not have considered. The human aspect of the design is not just about perspectives, it is also about input and what is working for as many people as possible.
 
 <div class="responsive-video-container">
-  <iframe src="(https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/view?usp=sharing)" title="Demo video" frameborder="0" allowfullscreen></iframe>
+  <iframe src="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/preview" title="Demo video" frameborder="0" allowfullscreen></iframe>
 </div>
 
 *A demo video of the DS3 VR experience.*
