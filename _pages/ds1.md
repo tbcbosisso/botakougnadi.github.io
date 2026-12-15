@@ -2,7 +2,7 @@
 title: "DS1: Design for Dimension, Carrburritos' Webpage MakeOver"
 permalink: /portfolio/ds1/
 layout: single
-author_profile: false
+author_profile: true
 toc: true
 ---
 
