@@ -16,7 +16,11 @@ During this design journey we overcame several challenges. To name a few, we str
 
 Finally, this experience highlighted the importance of balancing creativity, immersion, accessibility, and technical limitations when designing a VR experience. The project was enriching and enhanced my design skills.
 
-{% include video id="REPLACE-YOUTUBE-ID-VR" provider="youtube" %}
+<div class="responsive-video-container">
+  <iframe src="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/preview" title="Demo video" frameborder="0" allowfullscreen></iframe>
+</div>
+
+*A demo video of the DS3 VR experience.*
 
 ## Reflection questions
 
