@@ -21,7 +21,7 @@ ds1_devices:
 title: "Design Manifesto"
 permalink: /manifesto/
 layout: single
-author_profile: false
+author_profile: true
 read_time: true
 toc: true
 toc_label: "In this manifesto"
