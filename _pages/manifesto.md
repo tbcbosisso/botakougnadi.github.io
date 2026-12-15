@@ -41,7 +41,7 @@ Discussing the feedback as a group helped me understand the importance of thinki
 
 This changed the way I look at design. I can still use my own experiences to come up with ideas, but I should not assume that everyone will have the same experience. I want to understand the user's point of view before deciding what the final design should look like.
 
-{% include figure image_path="/assets/images/ds1-sketch-vs-final.jpg" alt="First Carrburritos sketch on the left, improved version on the right" caption="Evidence: On the left stands the first sketch for the Carrburritos website. On the right the improved version. The simplicity on the right is evidence of my overdoing on the left. One idea polished with user feedback." %}
+{% include figure image_path="/assets/images/ds1-sketch-vs-final.png" alt="First Carrburritos sketch on the left, improved version on the right" caption="Evidence: On the left stands the first sketch for the Carrburritos website. On the right the improved version. The simplicity on the right is evidence of my overdoing on the left. One idea polished with user feedback." %}
 
 ## 2. Explore Different Ideas Before Settling on One
 
@@ -77,9 +77,9 @@ I also noted that data can be presented in ways that influence people's opinions
 
 In our final product, we had both the analytical and persuasive visualizations displayed on different webpages. Here is a pick at them.
 
-[Explore Analytical & Persuasive visualizations.](REPLACE-WITH-YOUR-DS2-SITE-URL)
+[Explore Analytical](https://liam-turner14.github.io/DesignSprint2Analytical/) & [Persuasive](https://tbcbosisso.github.io/Music-Visualization-HCI/) visualizations.
 
-{% include video id="REPLACE-YOUTUBE-ID" provider="youtube" %}
+{% include video id="https://www.youtube.com/watch?v=N79zL8O7HdM&t=14s" provider="youtube" %}
 
 *Analytical & Persuasive demo video.*
 
@@ -93,13 +93,13 @@ DS4 gave me another opportunity to practice usability testing. Being able to wat
 
 These experiences showed me that design improves when different people are involved. Designers bring their ideas, but users bring experiences and perspectives that designers might not have considered. The human aspect of the design is not just about perspectives, it is also about input and what is working for as many people as possible.
 
-{% include video id="REPLACE-YOUTUBE-ID-VR" provider="youtube" %}
+{% include video id="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/view?usp=sharing" provider="youtube" %}
 
 *A demo video of the DS3 VR experience.*
 
 Below is an extract of the usability testing done on the DS4 ice cream website (I have received informed consent to publish this audio record).
 
-<audio controls src="{{ site.baseurl }}/assets/audio/ds4-usability-test.mp3">Your browser does not support audio.</audio>
+<audio controls src="{{ site.baseurl }}/assets/images/UsabilityTestingDS4OS.mpeg">Your browser does not support audio.</audio>
 
 *Audio ice cream short seemingly overzealous: the audio allows the design to note the interaction between the user and the product trying to complete a task.*
 
