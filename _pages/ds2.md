@@ -31,6 +31,11 @@ The persuasive visualization was designed to guide viewers toward one main takea
 Explore the [analytical](https://liam-turner14.github.io/DesignSprint2Analytical/) and [persuasive](https://tbcbosisso.github.io/Music-Visualization-HCI/) visualizations]
 
 {% include figure image_path="/assets/images/ds2-persuasive.png" alt="Persuasive music visualization" caption="The persuasive visualization." %}
+<div class="responsive-video-container">
+  <iframe src="https://www.youtube.com/embed/N79zL8O7HdM?start=14" title="Demo video" frameborder="0" allowfullscreen></iframe>
+</div>
+
+*Analytical & Persuasive demo video.*
 
 ## Overall conclusion
 
