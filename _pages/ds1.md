@@ -24,7 +24,7 @@ The group also gathered feedback from potential users to improve its designs. Fe
 
 Overall, the project resulted in a more organized and user-friendly design that aimed to make ordering from Carrburritos easier while encouraging Davidson students to connect with local businesses. The group felt that its final prototype improved the original website but recognized that further testing and refinement would be helpful.
 
-{% include figure image_path="/assets/images/ds1-sketch-vs-final.jpg" alt="First sketch beside the improved prototype" caption="First sketch (left) and the improved version after feedback (right)." %}
+{% include figure image_path="/assets/images/ds1-sketch-vs-final.png" alt="First sketch beside the improved prototype" caption="First sketch (left) and the improved version after feedback (right)." %}
 
 ## Reflection questions
 
@@ -42,3 +42,6 @@ We gathered feedback from potential users who tested our prototypes. Their feedb
 
 **5. What did you learn from this project, and what could be improved in the future?**
 We learned how important it is to design around the needs of the audience and the specific device being used. We also learned that user feedback can reveal problems that designers might not notice on their own. In the future, we could improve the prototypes by testing them in real-life settings, making better use of smartwatch space, and adjusting the large touchscreen to make ordering more comfortable for multiple people.
+
+**AI Policy**
+After drafting reflection section, AI "chatgpt" was used to polish the final text. 
