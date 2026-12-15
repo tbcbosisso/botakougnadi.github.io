@@ -79,7 +79,7 @@ In our final product, we had both the analytical and persuasive visualizations d
 
 [Explore Analytical](https://liam-turner14.github.io/DesignSprint2Analytical/) & [Persuasive](https://tbcbosisso.github.io/Music-Visualization-HCI/) visualizations.
 
-{% include video id="https://www.youtube.com/watch?v=N79zL8O7HdM&t=14s" provider="youtube" %}
+{% include video id="N79zL8O7HdM" provider="youtube" %}
 
 *Analytical & Persuasive demo video.*
 
