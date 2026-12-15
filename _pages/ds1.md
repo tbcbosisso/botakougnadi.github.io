@@ -44,4 +44,4 @@ We gathered feedback from potential users who tested our prototypes. Their feedb
 We learned how important it is to design around the needs of the audience and the specific device being used. We also learned that user feedback can reveal problems that designers might not notice on their own. In the future, we could improve the prototypes by testing them in real-life settings, making better use of smartwatch space, and adjusting the large touchscreen to make ordering more comfortable for multiple people.
 
 **AI Policy**
-After drafting reflection section, AI "chatgpt" was used to polish the final text. 
+After drafting text for this page, AI "chatgpt" was used to polish the final text. 
