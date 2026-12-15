@@ -2,13 +2,13 @@
 title: "DS4: A Sweet Surprise, Redesigning Seemingly Overzealous & Carolina Cones"
 permalink: /portfolio/ds4/
 layout: single
-author_profile: false
+author_profile: true
 toc: true
 ---
 
 *Group project by Jesse Carr, Daniela Martinez Becerra, Melissa Mugengano, and Bosisso Charles Takougnadi. [Read the original on Medium](https://medium.com/@jecarr/a-sweet-surprise-redesigning-seemingly-overzealous-carolina-cones-e287fa4d25e3). [← Back to Portfolio]({{ '/portfolio/' | relative_url }})*
 
-**My role:** [Add your specific contribution here.]
+**My role:** I carried the usability testing with target users, develop Figma prototypes and contributed to Medium post writing.
 
 This project focused on redesigning the websites of two North Carolina ice cream shops: Seemingly Overzealous (SO) and Carolina Cones (CC). The goal was to create websites that better represented each shop's personality, values, and community while improving usability and accessibility.
 
@@ -24,7 +24,7 @@ The team also presented its work to classmates, receiving positive feedback abou
 
 Ultimately, the project demonstrated how research, prototyping, accessibility considerations, and user testing can help create websites that reflect a business's identity while providing a better experience for its customers.
 
-{% include figure image_path="/assets/images/ds4-prototype.jpg" alt="Seemingly Overzealous and Carolina Cones prototypes" caption="Figma prototypes for the two shops." %}
+{% include figure image_path="/assets/images/ds4-prototype.png" alt="Seemingly Overzealous and Carolina Cones prototypes" caption="Figma prototypes for the two shops." %}
 
 ## Reflection questions
 
@@ -44,3 +44,6 @@ One of the biggest challenges was balancing visual creativity with accessibility
 The human aspect was extremely important because the entire project revolved around understanding how customers perceive and interact with each business. Creating personas helped us imagine the needs of different customers, such as parents looking for family-friendly activities or individuals with dietary restrictions searching for safe ice cream options. Feedback from our four participants revealed problems we might not have noticed ourselves, such as the difficulty of finding Carolina Cones' winter closure information and the readability of certain text elements. Our classmates also provided useful suggestions that helped us refine the prototypes before the final presentation. This process showed us that designing a website should not just be about what we think looks good. It should be about creating something that makes sense to the people who will actually use it.
 
 **Overall takeaway:** This project taught us that effective design requires a balance between creativity, accessibility, and real user needs. Research and brainstorming helped establish a direction, but user testing showed us what actually worked and what needed improvement. Most importantly, we learned that even small design decisions, such as the placement of a banner, choice of font, or organization of a menu, can have a significant impact on someone's experience.
+
+**AI Policy**
+After drafting text for this page, AI "chatgpt" was used to polish the final text. 
