@@ -61,7 +61,7 @@ DS1 helped me understand that a design cannot be approached in exactly the same 
 
 For example, a smartwatch has limited space, so it cannot show the same amount of information as a desktop website. A large touchscreen in a restaurant also has a different purpose because people may be interacting with it together. I had to think about what information and features would make sense on each device rather than simply copying the same design across all three.
 
-This made me realize that the medium is part of the user experience. A design might look good on one device but become difficult to use on another. I want to consider where, when, and how people will use a product before deciding how it should be designed.
+This connects to interaction design concepts such as discoverability and feedback in Don Norman's [The Design of Everyday Things](https://drive.google.com/file/d/1nQvmNzbUI3KnNwkuFJlBy6Q8O51kJqxu/view?usp=sharing). People need to recognize what actions they can take and understand the results. I then realized that the medium is part of the user experience. A design might look good on one device but become difficult to use on another. I want to consider where, when, and how people will use a product before deciding how it should be designed.
 
 Here are the final products of the Carrburritos designs: the smartwatch, the desktop and the display screen.
 
@@ -73,9 +73,10 @@ Users should be able to distinguish them easily. Otherwise, it is a bad design.
 
 DS2 taught me that the way data is represented can change how people understand it. Our project involved analytical and persuasive visualization. Since I mainly worked on the persuasive portion, my visualizations had to work together to communicate a story. My group and I agreed on the story, but making the visualizations reflect that story was one of the challenges. I worked on creating musical representations that stayed connected to the idea of music while still being easy for viewers to read. I learned that a visualization is not successful just because it looks interesting. People should also be able to recognize and understand what the data is showing.
 
-I also noted that data can be presented in ways that influence people's opinions. If a designer is not careful, a visualization can give the wrong impression or hide important information. This is why I think honesty is just as important as creativity when working with data. Beyond observing design ethics, I want my visualizations to communicate information clearly. The goal is to avoid confusing people or making the data appear to say something it does not.
+In the [39 studies about human perception in 30 minutes](https://medium.com/@kennelliott/39-studies-about-human-perception-in-30-minutes-4728f9e31a73), we note a highlight of connecting visual representations to the data. Thus, a chart is not successful just because it looks appealing. It must help people interpret information accurately. Then I note that data can be presented in ways that influence people's opinions. If a designer is not careful, a visualization can give the wrong impression or hide important information. This is why I think honesty is just as important as creativity when working with data. Beyond observing design ethics, I want my visualizations to communicate information clearly. The goal is to avoid confusing people or making the data appear to say something it does not.
 
-In our final product, we had both the analytical and persuasive visualizations displayed on different webpages. Here is a pick at them.
+
+In our final product, we had both the analytical and persuasive visualizations displayed on different webpages. Here is a peek at them.
 
 [Explore Analytical](https://liam-turner14.github.io/DesignSprint2Analytical/) & [Persuasive](https://tbcbosisso.github.io/Music-Visualization-HCI/) visualizations.
 
@@ -93,7 +94,7 @@ One thing that stood out to me was how different my expectations were from what 
 
 DS4 gave me another opportunity to practice usability testing. Being able to watch people interact with the product rendered feedback understandable and easy to implement. Partially because we could see what was working and what needed improvement. Having visited the ice cream shop also helped me think about what the website should include and how it could reflect the actual business.
 
-These experiences showed me that design improves when different people are involved. Designers bring their ideas, but users bring experiences and perspectives that designers might not have considered. The human aspect of the design is not just about perspectives, it is also about input and what is working for as many people as possible.
+These experiences showed me that design improves when different people are involved. This connects to usability testing principles, such as those described by the [Nielsen Norman Group](https://www.nngroup.com/articles/usability-testing-101/), which emphasize observing users as they attempt realistic tasks. Designers bring their ideas, but users bring experiences and perspectives that designers might not have considered. The human aspect of the design is not just about perspectives, it is also about input and what is working for as many people as possible.
 
 <div class="responsive-video-container">
   <iframe src="https://drive.google.com/file/d/18RhrBacv2pQHyTNORyW6uBkPvdgA_ei4/preview" title="Demo video" frameborder="0" allowfullscreen></iframe>
@@ -101,7 +102,7 @@ These experiences showed me that design improves when different people are invol
 
 *A demo video of the DS3 VR experience.*
 
-Below is an extract of the usability testing done on the DS4 ice cream website (I have received informed consent to publish this audio record).
+Below is an extract of the usability testing done on the DS4 ice cream website (I have received informed consent to publish this audio record on public site from the participant).
 
 <audio controls src="{{ site.baseurl }}/assets/images/UsabilityTestingDS4OS.mpeg">Your browser does not support audio.</audio>
 
