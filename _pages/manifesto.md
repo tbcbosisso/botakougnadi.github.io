@@ -1,21 +1,21 @@
 ---
 gallery: null
 ds2_sheets:
-  - url: /assets/images/ds2-sheet1.jpg
-    image_path: /assets/images/ds2-sheet1.jpg
+  - url: /assets/images/ds2-sheet1.png
+    image_path: /assets/images/ds2-sheet1.png
     alt: "DS2 design sheet 1"
-  - url: /assets/images/ds2-sheet2.jpg
-    image_path: /assets/images/ds2-sheet2.jpg
+  - url: /assets/images/ds2-sheet2.png
+    image_path: /assets/images/ds2-sheet2.png
     alt: "DS2 design sheet 2"
 ds1_devices:
-  - url: /assets/images/ds1-watch.jpg
-    image_path: /assets/images/ds1-watch.jpg
+  - url: /assets/images/ds1-watch.png
+    image_path: /assets/images/ds1-watch.png
     alt: "Carrburritos smartwatch design"
-  - url: /assets/images/ds1-desktop.jpg
-    image_path: /assets/images/ds1-desktop.jpg
+  - url: /assets/images/ds1-desktop.png
+    image_path: /assets/images/ds1-desktop.png
     alt: "Carrburritos desktop design"
-  - url: /assets/images/ds1-touchscreen.jpg
-    image_path: /assets/images/ds1-touchscreen.jpg
+  - url: /assets/images/ds1-touchscreen.png
+    image_path: /assets/images/ds1-touchscreen.png
     alt: "Carrburritos touchscreen design"
 
 title: "Design Manifesto"
