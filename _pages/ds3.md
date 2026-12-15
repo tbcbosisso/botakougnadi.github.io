@@ -2,7 +2,7 @@
 title: "DS3: An Expedition to Mars, Our Virtual Reality Experience"
 permalink: /portfolio/ds3/
 layout: single
-author_profile: false
+author_profile: true
 toc: true
 ---
 
@@ -36,3 +36,6 @@ The most challenging areas were creating realistic 3D environments, implementing
 The human aspect played an important role in improving the overall experience. Working as a team allowed us to share ideas, divide responsibilities, and bring different creative perspectives into the project. Feedback from classmates was also valuable because it helped us identify problems that we might not have noticed ourselves. For example, their feedback helped us recognize that the exploration guide was unnecessary and obstructed the user's view. Removing it made the experience more natural and gave users greater freedom. This showed us that designing for users requires more than simply creating something that looks good; we also need to understand how people interact with it and respond to their experiences.
 
 This project taught us that the design process involves much more than turning an idea into a finished product. Brainstorming, prototyping, technical experimentation, and user feedback all played important roles in shaping the final experience. Most importantly, we learned that being flexible and willing to change our original ideas is essential to creating an experience that is both functional and enjoyable.
+
+**AI Policy**
+After drafting text for this page, AI "chatgpt" was used to polish the final text. 
