@@ -28,9 +28,9 @@ The dataset included information such as artist names, release years, artist ter
 
 The persuasive visualization was designed to guide viewers toward one main takeaway: having more artists represented in a genre does not necessarily mean that genre has higher popularity scores.
 
-[Explore the analytical and persuasive visualizations](REPLACE-WITH-YOUR-DS2-SITE-URL)
+Explore the [analytical](https://liam-turner14.github.io/DesignSprint2Analytical/) and [persuasive](https://tbcbosisso.github.io/Music-Visualization-HCI/) visualizations]
 
-{% include figure image_path="/assets/images/ds2-persuasive.jpg" alt="Persuasive music visualization" caption="The persuasive visualization." %}
+{% include figure image_path="/assets/images/ds2-persuasive.png" alt="Persuasive music visualization" caption="The persuasive visualization." %}
 
 ## Overall conclusion
 
@@ -52,3 +52,6 @@ After presenting our visualizations in class, we used feedback to make the chart
 
 **5. What did you learn from this project, and what could be improved in the future?**
 We learned that presenting data is not just about creating charts but also about making sure the information is accurate and not misleading. We realized that design choices, such as colors, labels, and animation, can influence how people interpret information. We also learned that it is important to acknowledge limitations in a dataset rather than make conclusions that the data cannot support. In the future, we could improve the project by using a larger and more balanced dataset, refining the genre categories, and making the visualizations even more interactive. We could also continue testing the designs with users to make sure the charts communicate the intended information clearly.
+
+**AI Policy**
+After drafting text for this page, AI "chatgpt" was used to polish the final text. 
