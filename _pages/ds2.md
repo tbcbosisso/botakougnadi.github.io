@@ -2,7 +2,7 @@
 title: "DS2: Music Through Genre and Generations, Design for Understanding"
 permalink: /portfolio/ds2/
 layout: single
-author_profile: false
+author_profile: true
 toc: true
 ---
 
