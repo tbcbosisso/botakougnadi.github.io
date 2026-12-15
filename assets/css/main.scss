@@ -1,0 +1,28 @@
+---
+---
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Portfolio cards: two per row on tablets and desktops */
+.feature__wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2em;
+}
+
+@media (min-width: 37.5em) {
+  .feature__wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.feature__item,
+.feature__item--left,
+.feature__item--center,
+.feature__item--right {
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  margin: 0 !important;
+}
