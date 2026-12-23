@@ -1,30 +1,35 @@
 ---
 layout: splash
 permalink: /
-title: "Welcome"
+title: "Bosisso Charles “TBC” Takougnadi"
 header:
-  overlay_color: "#1f3a5f"
-  overlay_filter: 0.4
+  overlay_color: "#14293d"
+  overlay_filter: 0.2
   actions:
-    - label: "View my Portfolio"
-      url: "/portfolio/"
-excerpt: "HCI design sprints and reflections by TBC Takougnadi, Davidson College."
+    - label: "View my Research"
+      url: "/research/"
+excerpt: "Biology and Computer Science at Davidson College, Class of 2027. Genomics, bioinformatics, and immunology."
 feature_row:
-  - title: "Portfolio"
-    excerpt: "Four design sprints, from research to prototype."
+  - title: "Research"
+    excerpt: "Yeast promoters and *C. elegans* gene expression, presented at three Verna Milla Symposia."
+    url: "/research/"
+    btn_label: "See research"
+    btn_class: "btn--primary"
+  - title: "Projects"
+    excerpt: "Code and computational work, from algorithms to VR."
+    url: "/projects/"
+    btn_label: "See projects"
+    btn_class: "btn--primary"
+  - title: "Design (HCI)"
+    excerpt: "Four design sprints and my design manifesto."
     url: "/portfolio/"
-    btn_label: "Explore"
+    btn_label: "See design work"
     btn_class: "btn--primary"
-  - title: "Design Manifesto"
-    excerpt: "What this semester taught me about designing for people."
-    url: "/manifesto/"
-    btn_label: "Read"
-    btn_class: "btn--primary"
-  - title: "About Me"
-    excerpt: "Biology, computer science, math, football, and anime."
-    url: "/about/"
-    btn_label: "Meet me"
+  - title: "CV"
+    excerpt: "Education, research, teaching, and skills."
+    url: "/cv/"
+    btn_label: "View CV"
     btn_class: "btn--primary"
 ---
-
+These four design sprints from my Human-Computer Interaction course show how I approach building tools for real users. [Read my Design Manifesto →]({{ '/manifesto/' | relative_url }})
 {% include feature_row %}
