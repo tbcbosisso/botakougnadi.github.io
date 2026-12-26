@@ -17,10 +17,8 @@ In the summer of 2026, I joined a genomic laboratory as a research assistant to 
 
 My responsibilities extended from strain confirmation and ATAC-seq library preparation to computational analysis. After a first unsuccessful ATAC-seq attempt, I adapted the nuclei isolation procedure, using a homogenizer as the alternative previously used by a peer. With insights from previous protocols, I modified the thawing and nuclei extraction solutions. To make my protocol more efficient through automation, I wrote a program that calculates the number of amplification cycles needed in library preparation from qPCR results, and I verified its output against manual calculations before adding it to my protocol. Finally, I used Galaxy to analyze the sequencing data and compare chromatin accessibility between strains.
 
-**Keywords:** pioneer factor, chromatin accessibility, ATAC-seq, *C. elegans*, EOR-1
-##
-**Methods and tools:** worm strain maintenance, PCR genotyping, qPCR, ATAC-seq, Python script for cycle calculation, Galaxy
-##
+**Keywords:** pioneer factor, chromatin accessibility, ATAC-seq, *C. elegans*, EOR-1\
+**Methods and tools:** worm strain maintenance, PCR genotyping, qPCR, ATAC-seq, Python script for cycle calculation, Galaxy\
 **Presentation:** Verna Miller Case Symposium, September 2026
 
 {% include figure image_path="/assets/images/poster-eor1.jpg" alt="Research poster on EOR-1 pioneer factor activity" caption="Poster: EOR-1 pioneer factor activity in C. elegans." %}
