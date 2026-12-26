@@ -21,9 +21,9 @@ My responsibilities extended from strain confirmation and ATAC-seq library prepa
 **Methods and tools:** worm strain maintenance, PCR genotyping, qPCR, ATAC-seq, Python script for cycle calculation, Galaxy\
 **Presentation:** Verna Miller Case Symposium, September 2026
 
-{% include figure image_path="/assets/images/poster-eor1.jpg" alt="Research poster on EOR-1 pioneer factor activity" caption="Poster: EOR-1 pioneer factor activity in C. elegans." %}
+{% include figure image_path="/assets/images/research/poster-eor1.png" alt="Research poster on EOR-1 pioneer factor activity" caption="Poster: EOR-1 pioneer factor activity in C. elegans." %}
 
-[Download the poster (PDF)]({{ '/assets/posters/eor1-poster.pdf' | relative_url }})
+[Download the poster (PDF)]({{ '/assets/posters/poster-eor1.pdf' | relative_url }})
 
 ## Recharacterizing the function of NHR-48
 
@@ -31,11 +31,13 @@ My responsibilities extended from strain confirmation and ATAC-seq library prepa
 
 On this project, my roles included analysis and interpretation of RNA sequencing data with Galaxy. I also analyzed immunoprecipitation sequencing data to explore the effect of NHR-48 on gene expression. In collaboration, we identified genes impacted by NHR-48 regulation. Using the available literature, I connected our findings to existing research on NHR-48 and on similar nuclear hormone receptors such as DAF-12. I gave a presentation in the lab on our findings as we set the foundation for future experiments, and my team presented at the Verna Miller Case Symposium.
 
-**Keywords:** differential gene expression, RNA-seq, nuclear hormone receptors, NHR-48, NHR-25
-**Methods and tools:** RNA-seq analysis, immunoprecipitation sequencing analysis, R studio, Galaxy
+**Keywords:** differential gene expression, RNA-seq, nuclear hormone receptors, NHR-48, NHR-25\
+**Methods and tools:** RNA-seq analysis, immunoprecipitation sequencing analysis, R studio, Galaxy\
 **Presented:** Verna Miller Case Symposium, April 2026
 
-{% include figure image_path="/assets/images/poster-nhr.jpg" alt="Research poster on NHR-25 and NHR-48" caption="Poster: differential gene expression analysis of NHR-25 and NHR-48." %}
+{% include figure image_path="/assets/images/research/poster-nhr.png" alt="Research poster on NHR-25 and NHR-48" caption="Poster: differential gene expression analysis of NHR-25 and NHR-48." %}
+
+[Download the poster (PDF)]({{ '/assets/posters/poster-nhr.pdf' | relative_url }})
 
 ## Shadowing cancer research at MD Anderson
 
@@ -49,8 +51,10 @@ From early December 2025 to late January 2026, I shadowed the laboratory of Dr. 
 
 Research on gene expression requires an understanding of promoters. Yeast has a small genome, but it is still hard to know which genes are encoded by which promoters. The solution is a genomic database that matches every yeast gene one-to-one with its encoding promoters. To build it, I spent the summer of 2024 with Dr. Laurie Heyer working on an annotation project in *Saccharomyces cerevisiae*. I designed a distance-matching Python algorithm to pair promoters with their encoding genes. Along the way, I learned to identify promoter regions and their functions, and I learned the Linux environment. I spent time adapting and optimizing the algorithm for the best outcome, and using computational tools and genetic data, I produced a local genomic database.
 
-**Keywords:** promoters, *S. cerevisiae*, genome annotation, algorithm design
-**Methods and tools:** Python, Linux
+**Keywords:** promoters, *S. cerevisiae*, genome annotation, algorithm design\
+**Methods and tools:** Python, Linux\
 **Presented:** Verna Miller Case Symposium, September 2024
 
-{% include figure image_path="/assets/images/poster-yeast.jpg" alt="Research poster on yeast promoter matching" caption="Poster: matching yeast promoters to their encoding genes." %}
+{% include figure image_path="/assets/images/research/poster-yeast.png" alt="Research poster on yeast promoter matching" caption="Poster: matching yeast promoters to their encoding genes." %}
+
+[Download the poster (PDF)]({{ '/assets/posters/poster-yeast.pdf' | relative_url }})
