@@ -11,15 +11,17 @@ My research sits between biology and computation. I'm interested in **bioinforma
 
 ## Pioneer factor activity of EOR-1 in *C. elegans*
 
-**Summer 2026 | Genomics laboratory, Davidson College | Advisor: [Dr. Debbie Thurtle-Schmidt, PhD]**
+**Summer 2026 | Genomics laboratory, Davidson College | Advisor: Dr. Debbie Thurtle-Schmidt, PhD**
 
 In the summer of 2026, I joined a genomic laboratory as a research assistant to investigate the pioneer activity of the transcription factor EOR-1 in *Caenorhabditis elegans*, commonly known as worms. Pioneer factor activity promotes chromatin accessibility in the motif region of the transcription factor. I hypothesized that EOR-1 promotes chromatin accessibility and is therefore a pioneer factor. I used ATAC sequencing to compare chromatin accessibility between wild type worms and *eor-1(ok1127)* mutants.
 
 My responsibilities extended from strain confirmation and ATAC-seq library preparation to computational analysis. After a first unsuccessful ATAC-seq attempt, I adapted the nuclei isolation procedure, using a homogenizer as the alternative previously used by a peer. With insights from previous protocols, I modified the thawing and nuclei extraction solutions. To make my protocol more efficient through automation, I wrote a program that calculates the number of amplification cycles needed in library preparation from qPCR results, and I verified its output against manual calculations before adding it to my protocol. Finally, I used Galaxy to analyze the sequencing data and compare chromatin accessibility between strains.
 
 **Keywords:** pioneer factor, chromatin accessibility, ATAC-seq, *C. elegans*, EOR-1
+##
 **Methods and tools:** worm strain maintenance, PCR genotyping, qPCR, ATAC-seq, Python script for cycle calculation, Galaxy
-**Presented:** Verna Miller Case Symposium, September 2026
+##
+**Presentation:** Verna Miller Case Symposium, September 2026
 
 {% include figure image_path="/assets/images/poster-eor1.jpg" alt="Research poster on EOR-1 pioneer factor activity" caption="Poster: EOR-1 pioneer factor activity in C. elegans." %}
 
